@@ -4,7 +4,7 @@
   }
   window.__lcGitSyncPatched = true;
 
-  const CHECK_URL_REGEX = /\/submissions\/detail\/(\d+)\/check\/?(?:\?|$)/;
+  const CHECK_URL_REGEX = /\/submissions\/detail\/(\d+)\/(?:v\d+\/)?check\/?(?:\?|$)/;
   const MESSAGE_SOURCE = "leetcode-git-sync";
   const seenSubmissionIds = new Set();
   const originalFetch = window.fetch;
