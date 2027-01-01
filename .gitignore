@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets / env files
+.env
+.env.*
+*.local
+
+# Logs and temp files
+*.log
+npm-debug.log*
+
+# Extension packaging artifacts
+*.zip
+*.crx
+*.pem
+
+# Dependencies (if added later)
+node_modules/
